@@ -1,0 +1,99 @@
+Post & Comment API System
+
+⏰ Time: 20-30 Minutes
+
+📌 Task Overview:
+Create a simple Post & Comment API system using Laravel.
+
+
+---
+
+📂 Requirements:
+
+1️⃣ Create Two Models:
+
+Post
+
+Comment
+
+
+2️⃣ Database Structure:
+
+Post Table:
+
+id
+
+title (string)
+
+content (text)
+
+timestamps
+
+
+Comment Table:
+
+id
+
+post_id (foreign key)
+
+comment (text)
+
+timestamps
+
+
+
+---
+
+🔗 Relationship:
+
+One Post has Many Comments
+
+One Comment belongs to One Post
+
+
+
+---
+
+🚀 API Endpoints Required:
+
+1. Create Post
+
+POST /api/posts
+
+Validation required
+
+
+
+2. Add Comment to Post
+
+POST /api/posts/{id}/comments
+
+Validation required
+
+
+
+3. Get Post with Comments
+
+GET /api/posts/{id}
+
+Must return Post with all comments in JSON format
+
+
+
+
+
+---
+
+✅ Evaluation Criteria:
+
+Proper migration
+
+Correct Eloquent relationship
+
+Validation used
+
+Clean JSON response
+
+Code structure
+
+Error handling (Post not found)
